@@ -1,0 +1,38 @@
+{
+  "game": "Damas",
+  "board": { "rows": 8, "columns": 8 },
+  "players": { "count": 2, "symbols": ["X", "O"] },
+  "rules": {
+    "movement": { "type": "DIAGONAL", "maxDistance": 3 },
+    "capture": { "type": "JUMP" },
+    "winCondition": { "type": "ELIMINATION" },
+    "drawCondition": { "type": "NONE" }
+  },
+  "initialSetup": [
+    { "player": 0, "row": 0, "column": 1 },
+    { "player": 0, "row": 0, "column": 3 },
+    { "player": 0, "row": 0, "column": 5 },
+    { "player": 0, "row": 0, "column": 7 },
+    { "player": 0, "row": 1, "column": 0 },
+    { "player": 0, "row": 1, "column": 2 },
+    { "player": 0, "row": 1, "column": 4 },
+    { "player": 0, "row": 1, "column": 6 },
+    { "player": 0, "row": 2, "column": 1 },
+    { "player": 0, "row": 2, "column": 3 },
+    { "player": 0, "row": 2, "column": 5 },
+    { "player": 0, "row": 2, "column": 7 },
+
+    { "player": 1, "row": 5, "column": 0 },
+    { "player": 1, "row": 5, "column": 2 },
+    { "player": 1, "row": 5, "column": 4 },
+    { "player": 1, "row": 5, "column": 6 },
+    { "player": 1, "row": 6, "column": 1 },
+    { "player": 1, "row": 6, "column": 3 },
+    { "player": 1, "row": 6, "column": 5 },
+    { "player": 1, "row": 6, "column": 7 },
+    { "player": 1, "row": 7, "column": 0 },
+    { "player": 1, "row": 7, "column": 2 },
+    { "player": 1, "row": 7, "column": 4 },
+    { "player": 1, "row": 7, "column": 6 }
+  ]
+}

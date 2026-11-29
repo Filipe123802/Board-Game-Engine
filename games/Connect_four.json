@@ -1,0 +1,11 @@
+{
+  "game": "Connect Four",
+  "board": { "rows": 6, "columns": 7 },
+  "players": { "count": 2, "symbols": ["X", "O"] },
+  "rules": {
+    "placement": { "type": "GRAVITY" },
+    "capture": { "type": "NONE"},
+    "winCondition": { "type": "ALIGNMENT", "quantity": 4 },
+    "drawCondition": { "type": "FULL_BOARD" }
+  }
+}

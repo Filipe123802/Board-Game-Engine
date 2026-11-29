@@ -1,0 +1,17 @@
+{
+  "game": "Travessia ortogonal",
+  "board": { "rows": 5, "columns": 3 },
+  "players": { "count": 2, "symbols": ["X", "O"] },
+  "rules": {
+    "movement": { "type": "ORTHOGONAL", "maxDistance": 1 },
+    "capture": { "type": "NONE" },
+    "winCondition": { "type": "REACH_POSITION" },
+    "drawCondition": { "type": "NONE" }
+  },
+  "initialSetup": [
+    { "player": 0, "row": 0, "column": 0 },
+    { "player": 0, "row": 0, "column": 2 },
+    { "player": 1, "row": 3, "column": 1 },
+    { "player": 1, "row": 4, "column": 1 }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "game": "Gomoku",
+  "board": { "rows": 10, "columns": 10 },
+  "players": { "count": 2, "symbols": ["X", "O"] },
+  "rules": {
+    "placement": { "type": "EMPTY_POSITION" },
+    "capture": { "type": "NONE"},
+    "winCondition": { "type": "ALIGNMENT", "quantity": 5 },
+    "drawCondition": { "type": "FULL_BOARD" }
+  }
+}

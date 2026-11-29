@@ -1,0 +1,11 @@
+{
+  "game": "Jogo da velha",
+  "board": { "rows": 3, "columns": 3 },
+  "players": { "count": 2, "symbols": ["X", "O"] },
+  "rules": {
+    "placement": { "type": "EMPTY_POSITION" },
+    "capture": { "type": "NONE"},
+    "winCondition": { "type": "ALIGNMENT", "quantity": 3 },
+    "drawCondition": { "type": "FULL_BOARD" }
+  }
+}
