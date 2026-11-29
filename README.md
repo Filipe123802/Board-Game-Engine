@@ -55,8 +55,6 @@ O motor suporta:
 
 ```text
 PROJETO/
-├── .vscode/                    # Configurações do VS CODE 
-│   └── settings.json
 ├── games/                      # Arquivos JSON com a configuração de cada jogo
 │   ├── Connect_four.json
 │   ├── Damas.json
