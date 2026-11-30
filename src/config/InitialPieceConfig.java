@@ -23,6 +23,6 @@ public final class InitialPieceConfig {
 
     //GETTERS
     public int getPlayerIndex() { return playerIndex; }
-    public int getRow()         { return row; }
-    public int getCol()         { return col; }
+    public int getRow() { return row; }
+    public int getCol() { return col; }
 }

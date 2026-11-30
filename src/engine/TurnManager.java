@@ -20,7 +20,7 @@ public class TurnManager {
 
     //GETTERS
     public List<Player> getPlayers() { return players; }
-    public int getTurnNumber()       { return turnNumber; }
+    public int getTurnNumber() { return turnNumber; }
     public Player getCurrentPlayer() { return players.get(currentIndex); }
 
     //MÉTODOS

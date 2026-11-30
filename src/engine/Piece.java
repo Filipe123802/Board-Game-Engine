@@ -14,7 +14,7 @@ public final class Piece {
 
     //GETTERS
     public Player getOwner() { return owner; }
-    public String getSymbol(){ return owner.getSymbol(); }
+    public String getSymbol() { return owner.getSymbol(); }
 
     //MÉTODOS
     @Override

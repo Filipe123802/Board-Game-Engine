@@ -39,7 +39,6 @@ public final class Move {
         if (isPlacement()) {
             return "Move{to = " + to + "}";
         }
-
         return "Move{from = " + from + ", to = " + to + "}";
     }
 }

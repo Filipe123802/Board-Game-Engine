@@ -65,15 +65,15 @@ public final class GameConfig {
     }
 
     //GETTERS
-    public String getName()                           { return name; }
-    public int getRows()                              { return rows; }
-    public int getCols()                              { return cols; }
-    public List<String> getSymbols()                  { return symbols; }
-    public RuleConfig getPlacement()                  { return placement; }
-    public RuleConfig getMovement()                   { return movement; }
-    public RuleConfig getCapture()                    { return capture; }
-    public RuleConfig getWinCondition()               { return winCondition; }
-    public RuleConfig getDrawCondition()              { return drawCondition; }
+    public String getName() { return name; }
+    public int getRows() { return rows; }
+    public int getCols() { return cols; }
+    public List<String> getSymbols() { return symbols; }
+    public RuleConfig getPlacement() { return placement; }
+    public RuleConfig getMovement() { return movement; }
+    public RuleConfig getCapture() { return capture; }
+    public RuleConfig getWinCondition() { return winCondition; }
+    public RuleConfig getDrawCondition() { return drawCondition; }
     public List<InitialPieceConfig> getInitialSetup() { return initialSetup; }
 
     //MÉTODOS
