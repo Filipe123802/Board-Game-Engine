@@ -102,9 +102,7 @@ public final class ConsoleUI {
         if (config.getMovement() != null) {
             RuleFactory.createMovement(config.getMovement());
         }
-        if (config.getCapture() != null) {
-            RuleFactory.createCapture(config.getCapture());
-        }
+        RuleFactory.createCapture(config.getCapture());
         RuleFactory.createWinCondition(config.getWinCondition());
         RuleFactory.createDrawCondition(config.getDrawCondition());
     }
